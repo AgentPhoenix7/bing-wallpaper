@@ -1,5 +1,7 @@
 ## Bing Wallpaper
 
+2026-12-11 | [Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg)
+
 2026-12-09 | [Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg)
 
 2026-12-08 | [American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](https://bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg)
