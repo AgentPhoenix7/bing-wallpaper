@@ -58,7 +58,8 @@ jobs:
         with:
           java-version: '25'
           distribution: 'temurin'
-          check-latest: true
+          # Prefer the runner's preinstalled JDK to avoid an Adoptium API lookup.
+          check-latest: false
           cache: 'maven'
       - name: Build and test with Maven
         run: mvn -B verify --file pom.xml
